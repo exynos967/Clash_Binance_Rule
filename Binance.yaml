@@ -53,7 +53,7 @@ payload:
   - DOMAIN,www.yingwangtech.cloud
   - DOMAIN,www.yingwangtech.mobi
   - DOMAIN,www.yingwangtech.net
-  - DOMAIN-SUFFIX,appsflayer.com
+  - DOMAIN-SUFFIX,appsflyer.com
   - DOMAIN-SUFFIX,binance.cc
   - DOMAIN-SUFFIX,binance.charity
   - DOMAIN-SUFFIX,binance.cloud
